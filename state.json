@@ -10,20 +10,20 @@
       "last_checked": "2026-09-03T14:00:45.258533+00:00"
     },
     "zulip/zulip": {
-      "last_checked": "2026-11-28T18:22:41.777193+00:00",
-      "events_etag": "W/\"ab3ac46628388c2d23f005b57faed311e27795d70ff5eb5247a199309df37326\""
+      "last_checked": "2026-11-28T23:45:50.175728+00:00",
+      "events_etag": "W/\"38174fc056723778da6d373baae474e383c775a3cd4b77e9b383466169264e50\""
     },
     "stdlib-js/stdlib": {
-      "last_checked": "2026-11-28T18:17:41.777193+00:00"
+      "last_checked": "2026-11-28T23:40:50.175728+00:00"
     },
     "internetarchive/openlibrary": {
-      "last_checked": "2026-11-28T18:17:41.777193+00:00"
+      "last_checked": "2026-11-28T23:40:50.175728+00:00"
     },
     "RocketChat/Rocket.Chat": {
       "last_checked": "2026-10-24T13:00:38.003574+00:00"
     },
     "laurent22/joplin": {
-      "last_checked": "2026-11-28T18:17:41.777193+00:00"
+      "last_checked": "2026-11-28T23:40:50.175728+00:00"
     }
   },
   "notified": [
@@ -927,7 +927,11 @@
     "internetarchive/openlibrary#14748",
     "zulip/zulip#37078:freed:37537984290",
     "stdlib-js/stdlib#16938",
-    "internetarchive/openlibrary#14769"
+    "internetarchive/openlibrary#14769",
+    "zulip/zulip#34985:freed:37574192237",
+    "zulip/zulip#23380:freed:37571160916",
+    "stdlib-js/stdlib#16965",
+    "internetarchive/openlibrary#14771"
   ],
   "sent_messages": [
     {
@@ -6107,6 +6111,52 @@
       "message_id": 1080,
       "key": "internetarchive/openlibrary#14769",
       "sent_at": "2026-11-28T10:52:17.674364+00:00"
+    },
+    {
+      "message_id": 1081,
+      "chat_id": "5232390807",
+      "key": "zulip/zulip#34985:freed:37574192237",
+      "sent_at": "2026-11-28T23:55:50.175728+00:00"
+    },
+    {
+      "message_id": 1082,
+      "chat_id": "5232390807",
+      "key": "zulip/zulip#34985:freed:37574192237",
+      "sent_at": "2026-11-28T23:55:50.175728+00:00"
+    },
+    {
+      "message_id": 1083,
+      "chat_id": "5232390807",
+      "key": "zulip/zulip#34985:freed:37574192237",
+      "sent_at": "2026-11-28T23:55:50.175728+00:00"
+    },
+    {
+      "message_id": 1084,
+      "chat_id": "5232390807",
+      "key": "zulip/zulip#23380:freed:37571160916",
+      "sent_at": "2026-11-28T23:55:50.175728+00:00"
+    },
+    {
+      "message_id": 1085,
+      "chat_id": "5232390807",
+      "key": "zulip/zulip#23380:freed:37571160916",
+      "sent_at": "2026-11-28T23:55:50.175728+00:00"
+    },
+    {
+      "message_id": 1086,
+      "chat_id": "5232390807",
+      "key": "zulip/zulip#23380:freed:37571160916",
+      "sent_at": "2026-11-28T23:55:50.175728+00:00"
+    },
+    {
+      "message_id": 1087,
+      "key": "stdlib-js/stdlib#16965",
+      "sent_at": "2026-11-28T23:55:50.175728+00:00"
+    },
+    {
+      "message_id": 1088,
+      "key": "internetarchive/openlibrary#14771",
+      "sent_at": "2026-11-28T23:55:50.175728+00:00"
     }
   ],
   "telegram_update_offset": 523712411
