@@ -10,20 +10,20 @@
       "last_checked": "2026-09-03T14:00:45.258533+00:00"
     },
     "zulip/zulip": {
-      "last_checked": "2026-11-28T23:45:50.175728+00:00",
-      "events_etag": "W/\"38174fc056723778da6d373baae474e383c775a3cd4b77e9b383466169264e50\""
+      "last_checked": "2026-11-29T04:55:30.612297+00:00",
+      "events_etag": "W/\"e88006d00d150219e8e76a2fa543cd64385dbab79962ad121db77d96f9915e88\""
     },
     "stdlib-js/stdlib": {
-      "last_checked": "2026-11-28T23:40:50.175728+00:00"
+      "last_checked": "2026-11-29T04:50:30.612297+00:00"
     },
     "internetarchive/openlibrary": {
-      "last_checked": "2026-11-28T23:40:50.175728+00:00"
+      "last_checked": "2026-11-29T04:50:30.612297+00:00"
     },
     "RocketChat/Rocket.Chat": {
       "last_checked": "2026-10-24T13:00:38.003574+00:00"
     },
     "laurent22/joplin": {
-      "last_checked": "2026-11-28T23:40:50.175728+00:00"
+      "last_checked": "2026-11-29T04:50:30.612297+00:00"
     }
   },
   "notified": [
@@ -931,7 +931,11 @@
     "zulip/zulip#34985:freed:37574192237",
     "zulip/zulip#23380:freed:37571160916",
     "stdlib-js/stdlib#16965",
-    "internetarchive/openlibrary#14771"
+    "internetarchive/openlibrary#14771",
+    "zulip/zulip#23380:freed:37590683609",
+    "stdlib-js/stdlib#16972",
+    "laurent22/joplin#17226",
+    "laurent22/joplin#17225"
   ],
   "sent_messages": [
     {
@@ -6157,6 +6161,39 @@
       "message_id": 1088,
       "key": "internetarchive/openlibrary#14771",
       "sent_at": "2026-11-28T23:55:50.175728+00:00"
+    },
+    {
+      "message_id": 1089,
+      "chat_id": "5232390807",
+      "key": "zulip/zulip#23380:freed:37590683609",
+      "sent_at": "2026-11-29T05:05:30.612297+00:00"
+    },
+    {
+      "message_id": 1090,
+      "chat_id": "5232390807",
+      "key": "zulip/zulip#23380:freed:37590683609",
+      "sent_at": "2026-11-29T05:05:30.612297+00:00"
+    },
+    {
+      "message_id": 1091,
+      "chat_id": "5232390807",
+      "key": "zulip/zulip#23380:freed:37590683609",
+      "sent_at": "2026-11-29T05:05:30.612297+00:00"
+    },
+    {
+      "message_id": 1092,
+      "key": "stdlib-js/stdlib#16972",
+      "sent_at": "2026-11-29T05:05:30.612297+00:00"
+    },
+    {
+      "message_id": 1093,
+      "key": "laurent22/joplin#17226",
+      "sent_at": "2026-11-29T05:05:30.612297+00:00"
+    },
+    {
+      "message_id": 1094,
+      "key": "laurent22/joplin#17225",
+      "sent_at": "2026-11-29T05:05:30.612297+00:00"
     }
   ],
   "telegram_update_offset": 523712411
